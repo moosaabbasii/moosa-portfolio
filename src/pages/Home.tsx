@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import BlockField from '../components/BlockField'
 import { researchInterests, news, experience } from '../data/portfolio'
 
-const researchRoles = experience.filter(e => e.type === 'Research')
+const currentWork = experience.filter(entry => entry.showInCurrentWork ?? (entry.type === 'Research'))
 
 export default function Home() {
   return (
@@ -46,17 +46,17 @@ export default function Home() {
       </p>
 
       <h2 className="page-h2">Current Work</h2>
-      <div className="work-list">
-        {researchRoles.map(role => (
-          <div key={role.role + role.company} className="work-item">
-            <p className="work-title">{role.role}</p>
+      <ul className="work-list" role="list">
+        {currentWork.map(project => (
+          <li key={project.role + project.company} className="work-item">
+            <h3 className="work-title">{project.role}: {project.company}</h3>
             <p className="work-meta">
-              {role.company}{role.advisor ? ` · ${role.advisor}` : ''} · {role.period}
+              {[project.advisor, project.org, project.period].filter(Boolean).join(' · ')}
             </p>
-            <p className="prose">{role.bullets[0]}</p>
-          </div>
+            <p className="prose">{project.workSummary ?? project.bullets[0]}</p>
+          </li>
         ))}
-      </div>
+      </ul>
 
       <Link to="/research" className="more-link">Full research history and presentations →</Link>
 

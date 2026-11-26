@@ -41,7 +41,7 @@ export const badges = [
 export const news = [
   {
     date: 'Dec 2026',
-    text: 'Four posters I co-authored are on the December 4 program at the USF Bellini College REU Symposium.',
+    text: 'The December 4 program at the USF Bellini College REU Symposium includes four posters I authored and co-authored.',
   },
   {
     date: 'Nov 2026',
@@ -178,6 +178,7 @@ export const experience = [
     advisor: '',
     period: 'Aug 2026 – Present',
     type: 'Industry',
+    showInCurrentWork: true,
     bullets: [
       'Build features across AICC\'s PHP 8.1 backend and JavaScript interface, including multilingual workflows and admin dashboards; help scale the platform to more courses and colleges, shipping changes through peer code review.',
       'Implemented peer-reviewed fixes for the security assessment\'s findings, strengthening session validation, API authorization, response minimization, HTTP security headers, and cloud-storage access controls.',
@@ -192,6 +193,7 @@ export const experience = [
     advisor: 'Dr. Lawrence O. Hall · CRA UR2PhD Program',
     period: 'Aug 2026 – Present',
     type: 'Research',
+    workSummary: 'Testing whether vision-language models can detect endometriosis in laparoscopic images from only a few expert-labeled examples, reducing the annotation burden that keeps dedicated detectors out of most hospitals. I build the evaluation datasets and pipeline, run the few-shot experiments, and am extending the work to USF Health clinical images, toward active prompt tuning that selects which frames clinicians verify.',
     bullets: [
       'Built a patient-level evaluation dataset of 573 frames across 100+ patients for laparoscopic endometriosis detection, reconciling patient identity across dataset releases and identifying five clean videos overlapping with positive-set patients.',
       'Developed a reproducible GPT-4o/Gemini evaluation harness with cached responses, exact model-version logging, zero- and few-shot inference, reporting sensitivity, specificity, and 95% Wilson confidence intervals.',
@@ -232,6 +234,7 @@ export const experience = [
     advisor: 'Dr. Kaleemunnisa',
     period: 'Mar 2026 – Jun 2026',
     type: 'Research',
+    showInCurrentWork: false,
     bullets: [
       'Built a full-stack GHG analytics dashboard for ~50,000 synthetic transportation records, calculating ~83.8M kg CO₂ across five Scope 1 and Scope 3 categories using GHG Protocol and EPA SmartWay emission factors.',
       'Developed IsolationForest anomaly detection, Prophet time-series forecasting, and XGBoost emissions prediction (R² = 0.9965 on synthetic data), with interactive visualizations for transportation-emissions analysis.',
@@ -314,7 +317,7 @@ export const projects = [
     tech: ['Python', 'OpenCV', 'NumPy'],
     github: 'https://github.com/moosaabbasii/Digital-Image-Processing-DIP-',
     live: '',
-    featured: true,
+    featured: false,
     emoji: '🖼️',
     year: '2025',
   },
@@ -325,8 +328,8 @@ export const projects = [
       'Streamlit dashboard for a USF Patel College of Global Sustainability research collaboration. Interactive maps, state comparisons, and power metrics help users explore data center modernization opportunities, with preliminary scores and visible evidence gaps.',
     tech: ['Python', 'Streamlit', 'Plotly', 'Pandas', 'openpyxl'],
     github: '',
-    live: '',
-    featured: false,
+    live: 'https://data-center-modernization-dashboard.streamlit.app/',
+    featured: true,
     emoji: '🏢',
     year: 'Fall 2026',
   },
@@ -338,7 +341,7 @@ export const projects = [
     tech: ['Python', 'Streamlit', 'Plotly', 'Pandas', 'scikit-learn', 'Prophet', 'XGBoost'],
     github: 'https://github.com/moosaabbasii/usf-emissions-dashboard',
     live: 'https://usf-emissions-dashboard.streamlit.app',
-    featured: false,
+    featured: true,
     emoji: '🌿',
     year: 'Mar – Jun 2026',
   },
